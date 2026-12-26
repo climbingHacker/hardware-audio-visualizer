@@ -1,0 +1,6 @@
+.pio
+.vscode
+.platformio
+flake.lock
+result
+src/wireless-config.h
