@@ -17,7 +17,7 @@ A simple LED matrix Audio Visualizer built with a Waveshare RP2040-Zero and a KY
 
 The firmware is written for Platformio.
 
-Clone the repository and open the Project in VSCode with PlatformIO.
+Clone the repository and open the Project in VSCode with PlatformIO to upload or simply put `firmware.uf2` on the flash device that appears when you plug in your RP2040 with boot pressed.
 
 ## PCB Screenshot
 
