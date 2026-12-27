@@ -2,6 +2,7 @@
 
 A simple LED matrix Audio Visualizer built with a Waveshare RP2040-Zero and a KY-038 microphone sensor. The firmware samples the sensor’s analog output, runs an FFT, and displays the frequency magnitudes on a 64-pixel NeoPixel-compatible matrix, the Values are translated to hue.
 
+<video src="demo.mp4" controls></video>
 ## Bill of materials
 
 | Qty. | Item  | Example price |
